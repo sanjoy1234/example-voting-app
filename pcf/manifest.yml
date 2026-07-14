@@ -1,0 +1,9 @@
+applications:
+- name: example-voting-app
+  memory: 256M
+  instances: 2
+  buildpacks:
+  - python_buildpack
+  routes:
+  - route: voting-app.apps.internal
+  services: ['redis-sessions']
