@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: example-voting-app-config
+data:
+  APP_ID: example-voting-app
+  PORT: "80"
